@@ -57,6 +57,14 @@ MonoBehaviour:
       - .5
       - 
       - Gemini_Generated_Image_vjjjzvjjjzvjjjzv.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/Gemini_Generated_Image_vjjjzvjjjzvjjjzv (1)
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,6 +81,14 @@ MonoBehaviour:
       - .5
       - 
       - Gemini_Generated_Image_vjjjzvjjjzvjjjzv (3).png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/Gemini_Generated_Image_vjjjzvjjjzvjjjzv (2)
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -89,6 +105,14 @@ MonoBehaviour:
       - .5
       - 
       - Gemini_Generated_Image_th0ud4th0ud4th0u (2).png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/Gemini_Generated_Image_th0ud4th0ud4th0u (3).png
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,12 +129,20 @@ MonoBehaviour:
       - .5
       - 
       - Gemini_Generated_Image_th0ud4th0ud4th0u (1).png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Icon/Gemini_Generated_Image_th0ud4th0ud4th0u.png
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Character
     type: 1
-    textLength: 390
+    textLength: 586
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
   - rows:
@@ -166,9 +198,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u9B5A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Texture
     type: 1
-    textLength: 206
+    textLength: 226
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
   - rows:
@@ -411,9 +458,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM2
+      - BGM2
+      - Bgm
+      - BGM2.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 56
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
   - rows:
