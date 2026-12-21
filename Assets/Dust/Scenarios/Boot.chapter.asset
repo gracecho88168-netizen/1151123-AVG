@@ -213,9 +213,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Texture
     type: 1
-    textLength: 226
+    textLength: 237
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
   - rows:
@@ -227,9 +242,17 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bubble 1
+      - Particle System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Particle
     type: 1
-    textLength: 13
+    textLength: 36
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
   - rows:
