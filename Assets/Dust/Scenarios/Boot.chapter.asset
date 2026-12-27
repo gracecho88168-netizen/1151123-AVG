@@ -491,9 +491,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - BGM1
+      - BGM1
+      - Bgm
+      - BGM1.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Sound
     type: 1
-    textLength: 56
+    textLength: 75
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
   - rows:
