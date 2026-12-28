@@ -135,7 +135,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u597D\u4E86<color=#8F4586>\u5225\u5077\u61F6\u4E86</color>"
+      - "\u597D\u4E86<color=#8F4586>\u73A9\u4E86</color>"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1933,7 +1933,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Start
     type: 1
-    textLength: 3308
+    textLength: 3306
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
     entityIndexTbl: 
@@ -2670,7 +2670,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u597D\u4E86<color=#8F4586>\u5225\u5077\u61F6\u4E86</color>"
+      - "\u597D\u4E86<color=#8F4586>\u73A9\u4E86</color>"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -4528,6 +4528,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Start
     type: 1
-    textLength: 3308
+    textLength: 3306
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
