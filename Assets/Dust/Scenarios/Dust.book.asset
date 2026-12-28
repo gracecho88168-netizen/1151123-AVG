@@ -85,6 +85,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5E2B\u5085..\u5E2B\u5085\u4F60\u770B\u6709\u6CE1\u6CE1!!"
+      - 
+      - "\u5C0F\u9ED11"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -135,7 +137,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u597D\u4E86<color=#8F4586>\u73A9\u4E86</color>"
+      - "\u597D\u4E86<color=#8F4586>\u5225\u73A9\u4E86</color>"
+      - 
+      - 1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -159,6 +163,8 @@ MonoBehaviour:
       - 
       - 
       - "\u904E\u4F86\u770B\u770B\u9019\u88E1\u6709\u4EC0\u9EBC~"
+      - 
+      - 2
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -178,6 +184,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0F\u9ED1<size+8>\u4F60\u770B~</size>"
+      - 
+      - 3
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -217,6 +225,8 @@ MonoBehaviour:
       - 
       - 
       - "\u54C7!!\u8B1D\u8B1D\u5E2B\u5085\uFF0C\u6211\u8981\u958B\u52D5\u56C9"
+      - 
+      - "\u5C0F\u9ED12"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -435,6 +445,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0F\u9ED1\uFF0C\u5403\u98FD\u6C92\uFF1F"
+      - 
+      - 4
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -450,6 +462,8 @@ MonoBehaviour:
       - 
       - 
       - "\u98FD\u4E86!\u8B1D\u8B1D\u5E2B\u5085!"
+      - 
+      - "\u5C0F\u9ED13"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -465,6 +479,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5F88\u597D\uFF0C\u90A3\u5C31\u51FA\u53BB\u7DF4\u529F\u5427\u3002"
+      - 
+      - 5
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -479,7 +495,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u2026\u2026\u554A\uFF1F"
+      - "\u86E4\u2026\u2026\uFF1F"
+      - 
+      - "\u5C0F\u9ED14"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -495,6 +513,8 @@ MonoBehaviour:
       - 
       - 
       - "\u600E\u9EBC\uFF1F\u6709\u610F\u898B?"
+      - 
+      - 6
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1933,7 +1953,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Start
     type: 1
-    textLength: 3306
+    textLength: 3325
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
     entityIndexTbl: 
@@ -2411,6 +2431,32 @@ MonoBehaviour:
       debugIndex: 0
       strings:
       - Label
+      - Type
+      - Value
+      - FileType
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - scene_gallery
+      - Bool
+      - FALSE
+      - System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    name: Assets/Dust/Scenarios/Dust.xls:Param
+    type: 1
+    textLength: 50
+    headerRow: 0
+    sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
+  - rows:
+    - rowIndex: 0
+      debugIndex: 0
+      strings:
+      - Label
       - Title
       - Type
       - FileName
@@ -2439,35 +2485,109 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - 1
+      - 1
+      - Voice
+      - 1.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - 2
+      - 2
+      - Voice
+      - 2.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - 3
+      - 3
+      - Voice
+      - 3.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - 4
+      - 4
+      - Voice
+      - 4.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - 5
+      - 5
+      - Voice
+      - 5.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - 6
+      - 6
+      - Voice
+      - 6.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - "\u5C0F\u9ED11"
+      - "\u5C0F\u9ED11"
+      - Se
+      - "\u5C0F\u9ED11.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - "\u5C0F\u9ED12"
+      - "\u5C0F\u9ED12"
+      - Se
+      - "\u5C0F\u9ED12.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
+      strings:
+      - "\u5C0F\u9ED13"
+      - "\u5C0F\u9ED13"
+      - Se
+      - "\u5C0F\u9ED13.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - "\u5C0F\u9ED14"
+      - "\u5C0F\u9ED14"
+      - Se
+      - "\u5C0F\u9ED14.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Sound
     type: 1
-    textLength: 75
-    headerRow: 0
-    sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
-  - rows:
-    - rowIndex: 0
-      debugIndex: 0
-      strings:
-      - Label
-      - Type
-      - Value
-      - FileType
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 1
-      debugIndex: 1
-      strings:
-      - scene_gallery
-      - Bool
-      - FALSE
-      - System
-      isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    name: Assets/Dust/Scenarios/Dust.xls:Param
-    type: 1
-    textLength: 50
+    textLength: 207
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
   - rows:
@@ -2620,6 +2740,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5E2B\u5085..\u5E2B\u5085\u4F60\u770B\u6709\u6CE1\u6CE1!!"
+      - 
+      - "\u5C0F\u9ED11"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2670,7 +2792,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u597D\u4E86<color=#8F4586>\u73A9\u4E86</color>"
+      - "\u597D\u4E86<color=#8F4586>\u5225\u73A9\u4E86</color>"
+      - 
+      - 1
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2694,6 +2818,8 @@ MonoBehaviour:
       - 
       - 
       - "\u904E\u4F86\u770B\u770B\u9019\u88E1\u6709\u4EC0\u9EBC~"
+      - 
+      - 2
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2713,6 +2839,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0F\u9ED1<size+8>\u4F60\u770B~</size>"
+      - 
+      - 3
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2758,6 +2886,8 @@ MonoBehaviour:
       - 
       - 
       - "\u54C7!!\u8B1D\u8B1D\u5E2B\u5085\uFF0C\u6211\u8981\u958B\u52D5\u56C9"
+      - 
+      - "\u5C0F\u9ED12"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -3000,6 +3130,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5C0F\u9ED1\uFF0C\u5403\u98FD\u6C92\uFF1F"
+      - 
+      - 4
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -3015,6 +3147,8 @@ MonoBehaviour:
       - 
       - 
       - "\u98FD\u4E86!\u8B1D\u8B1D\u5E2B\u5085!"
+      - 
+      - "\u5C0F\u9ED13"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -3030,6 +3164,8 @@ MonoBehaviour:
       - 
       - 
       - "\u5F88\u597D\uFF0C\u90A3\u5C31\u51FA\u53BB\u7DF4\u529F\u5427\u3002"
+      - 
+      - 5
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -3044,7 +3180,9 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u2026\u2026\u554A\uFF1F"
+      - "\u86E4\u2026\u2026\uFF1F"
+      - 
+      - "\u5C0F\u9ED14"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -3060,6 +3198,8 @@ MonoBehaviour:
       - 
       - 
       - "\u600E\u9EBC\uFF1F\u6709\u610F\u898B?"
+      - 
+      - 6
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -4528,6 +4668,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Dust/Scenarios/Dust.xls:Start
     type: 1
-    textLength: 3306
+    textLength: 3325
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 465fabfa04c67364ba651229c175f815, type: 3}
